@@ -1,0 +1,11 @@
+# SASEHack 2020
+SASEHack 2020 was an online hackathon held on October 2nd, 2020. This event marked the debut of Team Regex, with members Alan Wen, Elbert Cheng, and Jonathan Chu, who together developed Day-by-Day, a mental health tracking application. Their application would place first overall in the entire competition.
+
+## Basic Information
+Event Date: 10/3/2020  
+Duration: 12 hours  
+Location: Online  
+Members: Alan Wen, Elbert Cheng, Jonathan Chu  
+Event Page: [DevPost](https://sasehack2020.devpost.com/project-gallery)  
+Project Repo: [GitHub](https://github.com/treblenaX/Day-By-Day)  
+Placement: **Top Team ($1000)**  
