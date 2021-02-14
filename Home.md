@@ -6,3 +6,5 @@ The Team Regex Wiki collects and organizes information regarding the involvement
 [Jonathan Chu](https://github.com/wenjalan/Regex/wiki/Jonathan-Chu)
 ## Events  
 [SASEHack 2020](https://github.com/wenjalan/Regex/wiki/SASEHack-2020)
+[WINFO 2021](https://github.com/wenjalan/Regex/wiki/WINFO-2021)  
+[Azure AI Hackathon 2021](https://github.com/wenjalan/Regex/wiki/Azure-AI-Hackathon-2021)
