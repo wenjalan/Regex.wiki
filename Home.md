@@ -2,7 +2,7 @@ The Team Regex Wiki collects and organizes information regarding the involvement
 ## Guides
 ## Members
 [Alan Wen](https://github.com/wenjalan/Regex/wiki/Alan-Wen)  
-[Elbert Cheng](https://github.com/wenjalan/Regex/wiki/Elbert-Cheng)
+[Elbert Cheng](https://github.com/wenjalan/Regex/wiki/Elbert-Cheng)  
 [Jonathan Chu](https://github.com/wenjalan/Regex/wiki/Jonathan-Chu)
 ## Events  
 [SASEHack 2020](https://github.com/wenjalan/Regex/wiki/SASEHack-2020)
