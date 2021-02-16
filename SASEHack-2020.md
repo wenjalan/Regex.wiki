@@ -9,7 +9,7 @@ Project Repo: [GitHub](https://github.com/treblenaX/Day-By-Day)
 Placement: **Top Team ($1000)**  
 
 ## Members
-Alan Wen (Front-end, Mental Illness Detection)  
+Alan Wen (Front-end, Mental Illness Detection, UI/UX)  
 Elbert Cheng (Back-end, Database)  
 Jonathan Chu (Google Maps Integration)  
 
