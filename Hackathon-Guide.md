@@ -6,12 +6,12 @@ The Hackathon Guide was made to serve the following purposes:
 
 ## Overview
 The Hackathon Guide is currently presented as six chapters:
-1. Team Formation
-2. Solution Brainstorming
-3. Project Drafting
-4. Specifications Writeup
-5. Implementation
-6. Presentation
+1. [Team Formation](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-1-team-formation)
+2. [Solution Brainstorming](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-2-solution-brainstorming)
+3. [Project Drafting](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-3-project-drafting)
+4. [Specifications Writeup](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-4-specifications-writeup)
+5. [Implementation](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-5-implementation)
+6. [Presentation](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-6-presentation)
 
 
 # Stage 1: Team Formation
