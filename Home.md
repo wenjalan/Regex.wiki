@@ -4,7 +4,7 @@ Team Regex is a competitive programming team based in Seattle, Washington. The T
 ## Members
 [Alan Wen](https://github.com/wenjalan/Regex/wiki/Alan-Wen)  
 [Elbert Cheng](https://github.com/wenjalan/Regex/wiki/Elbert-Cheng)  
-[Jonathan Chu](https://github.com/wenjalan/Regex/wiki/Jonathan-Chu)
+[Jonathan Chu](https://github.com/wenjalan/Regex/wiki/Jonathan-Chu)  
 [Full List](https://github.com/wenjalan/Regex/wiki/Member-List)
 ## Events  
 [SASEHack 2020](https://github.com/wenjalan/Regex/wiki/SASEHack-2020)  
