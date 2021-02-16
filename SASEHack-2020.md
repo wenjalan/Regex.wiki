@@ -10,4 +10,4 @@ Project Repo: [GitHub](https://github.com/treblenaX/Day-By-Day)
 Placement: **Top Team ($1000)**  
 
 ## Documentation
-[Mental Illness Detection Engine](https://github.com/wenjalan/Regex/blob/main/events/sasehack2020/docs/MoodTracker%20Pattern%20Recognition%20Engine.pdf)
+[Mental Illness Detection Engine (PDF)](https://github.com/wenjalan/Regex/blob/main/events/sasehack2020/docs/MoodTracker%20Pattern%20Recognition%20Engine.pdf)
