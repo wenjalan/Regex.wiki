@@ -8,3 +8,6 @@ Members: Alan Wen, Elbert Cheng, Jonathan Chu
 Event Page: [DevPost](https://sasehack2020.devpost.com/project-gallery)  
 Project Repo: [GitHub](https://github.com/treblenaX/Day-By-Day)  
 Placement: **Top Team ($1000)**  
+
+## Documentation
+[Google Docs: Mental Illness Detection Engine](https://github.com/wenjalan/Regex/blob/main/events/sasehack2020/docs/MoodTracker%20Pattern%20Recognition%20Engine.pdf)
