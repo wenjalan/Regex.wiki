@@ -22,6 +22,7 @@ The stage which team members are selected, before the main event. Some events wi
 ## Scouting Members
 When looking for members to form a team, the following are often considered:  
 * How much experience have they had with hackathons?  
+* Will they be available throughout the entire event?  
 * What kinds of things have they made in the past?  
 * What roles can they fulfill? 
 * What technologies, languages, and software are they familiar with?
@@ -29,6 +30,17 @@ When looking for members to form a team, the following are often considered:
 * How much direction would they need?
 * What other skills outside of programming and technology can they offer?
 * How comfortable are they with the rest of the team? 
+* What can they learn as part of Team Regex?  
+* How will they use their experience with Team Regex?  
+
+## Team Chemistry
+While it's hard to make an objective measure of a "good team", a few commonalities between teams with highly satisfied members has surfaced. Generally, team members who are highly satisfied with their teams:
+* Communicate open and honestly about their feelings and concerns  
+* Are able to both provide and receive criticism effectively  
+* Experience a feeling of growth or accomplishment throughout the event  
+* Are genuinely concerned about the quality of their work and putting out the best product
+* Aren't afraid to express opinions of dissent
+* Trust in their teammates to also put forward their best efforts  
 
 # Stage 2: Solution Brainstorming
 The stage at which a theme or problem has been announced and the opening bell has rung. The objective of this stage is to come up with as many ideas as possible while **strictly refraining from evaluating any one of them**. The point here is to cast as wide a net as possible for the largest number of ideas, such that the best ones float to the top.
