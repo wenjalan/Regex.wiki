@@ -1,5 +1,5 @@
-## Purpose
-The Hackathon Guide was made to serve the following purposes:  
+# Purpose
+The Hackathon Guide was made to serve the following use cases:  
 1. To introduce new members to the operating procedures of Team Regex 
 2. To act as a point-of-reference for operating procedures during hackathons  
 3. To document and revise operating procedures for future events  
@@ -15,13 +15,30 @@ The Hackathon Guide is currently presented as six chapters:
 
 
 # Stage 1: Team Formation
+The stage which team members are selected, before the main event. Some events will offer a team finding portion before the starting bell, but usually members of Team Regex will be scouted ahead of time. Hackathons will usually allow a team to consist of anywhere between 2 and 5 members, but some larger events may allow as many as a dozen. Keep in mind that the larger the team, the harder it is to coordinate. The smaller the team, the more ground each individual needs to make up.  
+
+## Scouting Members
+When looking for members to form a team, the following are often considered:  
+* How much experience have they had with hackathons?  
+* What kinds of things have they made in the past?  
+* What roles can they fulfill? 
+* What technologies, languages, and software are they familiar with?
+* How quickly would they be able to learn on the spot?
+* How much direction would they need?
+* What other skills outside of programming and technology can they offer?
+* How comfortable are they with the rest of the team? 
 
 # Stage 2: Solution Brainstorming
+The stage at which a theme or problem has been announced and the opening bell has rung. The objective of this stage is to come up with as many ideas as possible while **strictly refraining from evaluating any one of them**. The point here is to cast as wide a net as possible for the largest number of ideas, such that the best ones float to the top.
 
 # Stage 3: Project Drafting
+The stage at which a solution has been chosen by the team and the details can begin to solidify. The objective of this stage is to get everyone on the same page about what the project should look like, what it doesn't look like, and what is achievable by the end of the event.
 
 # Stage 4: Specifications Writeup
+The stage at which design documents are written, including UI diagrams, program flowcharts, database entity diagrams, class hierarchies, etc. It is also strongly recommended that a **project timeline** be established at this stage.
 
 # Stage 5: Implementation
+The stage at which the implementation of the project occurs, and the stage that usually takes the majority of the time. It is here where the real "programming" beings.
 
 # Stage 6: Presentation
+The stage at which submission materials are created, for the purposes of judging. This stage usually occurs during the late parts of the Implementation stage, and runs up until the deadline of the event.
