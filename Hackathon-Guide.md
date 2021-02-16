@@ -31,6 +31,13 @@ When looking for members to form a team, the following are often considered:
 # Stage 2: Solution Brainstorming
 The stage at which a theme or problem has been announced and the opening bell has rung. The objective of this stage is to come up with as many ideas as possible while **strictly refraining from evaluating any one of them**. The point here is to cast as wide a net as possible for the largest number of ideas, such that the best ones float to the top.
 
+## Ideation
+A Google Doc or similar should be created, such that all members have access to view and edit. Each member should try to come up with as many ideas for projects as possible, while recording them in the document. Ideas should be listed concisely, but specifically. There is to be absolutely zero evaluation or criticism of ideas at this stage. Some tips for generating ideas are as follows:
+1. Identify a problem first, then a solution to that problem
+2. Find inspiration from previous projects, event winning submissions, or news stories
+3. Mixing two ideas together
+4. Identify a disadvantaged group, and a solution to an issue they face
+
 # Stage 3: Project Drafting
 The stage at which a solution has been chosen by the team and the details can begin to solidify. The objective of this stage is to get everyone on the same page about what the project should look like, what it doesn't look like, and what is achievable by the end of the event.
 
