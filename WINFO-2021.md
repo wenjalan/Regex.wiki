@@ -10,4 +10,4 @@ Project Repo: [GitHub](https://github.com/treblenaX/winfo2021teamswan)
 Placement: Did Not Place in Finals  
 
 ## Documentation  
-[Winfo 2021: Team SWAN](https://github.com/wenjalan/Regex/blob/main/events/winfo2021/docs/Winfo%202021_%20Team%20SWAN.pdf)
+[Winfo 2021: Team SWAN (PDF)](https://github.com/wenjalan/Regex/blob/main/events/winfo2021/docs/Winfo%202021_%20Team%20SWAN.pdf)
