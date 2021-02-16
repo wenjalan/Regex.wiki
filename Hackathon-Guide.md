@@ -1,3 +1,5 @@
+_This page is currently under construction. Not all sections are complete._
+
 # Purpose
 The Hackathon Guide was made to serve the following use cases:  
 1. To introduce new members to the operating procedures of Team Regex 
