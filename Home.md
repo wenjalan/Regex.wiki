@@ -1,4 +1,4 @@
-The Team Regex Wiki collects and organizes information regarding the involvement, processes, and members of Team Regex.
+Team Regex is a competitive programming team based in Seattle, Washington. The Team Regex Wiki collects and organizes information regarding the involvement, processes, and members of Team Regex.
 ## Guides
 [Hackathon Guide](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide)  
 ## Members
