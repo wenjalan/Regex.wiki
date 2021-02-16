@@ -20,7 +20,7 @@ The Hackathon Guide is currently presented as six chapters:
 The stage which team members are selected, before the main event. Some events will offer a team finding portion before the starting bell, but usually members of Team Regex will be scouted ahead of time. Hackathons will usually allow a team to consist of anywhere between 2 and 5 members, but some larger events may allow as many as a dozen. Keep in mind that the larger the team, the harder it is to coordinate. The smaller the team, the more ground each individual needs to make up.  
 
 ## Scouting Members
-When looking for members to form a team, the following are often considered:  
+When looking for members to form a team, go beyond just choosing your best friends. Consider carefully the following criteria when choosing to reach out to someone:
 * How much experience have they had with hackathons?  
 * Will they be available throughout the entire event?  
 * What kinds of things have they made in the past?  
@@ -33,6 +33,15 @@ When looking for members to form a team, the following are often considered:
 * What can they learn as part of Team Regex?  
 * How will they use their experience with Team Regex?  
 
+An event as informal as a hackathon should not have a strict interview process (it is good to reach out to friends and acquaintances), but if one has too many possible team mates to reach out to, or is responsible for forming many different teams, the above criteria should serve as a fine starting point.
+
+## Defining Member Expectations
+Once members have been selected, establish standards of communication and set out clear expectations about the responsibilities of each member.
+* Establish a singular, source-of-all-truth, means of communication (Discord and Slack are good)  
+* Decide on a VCS platform or service to use  
+* Set clear expectations of the availability of all members
+* Ensure each member has the tools and software they need to work (devices, IDEs, logins)  
+
 ## Team Chemistry
 While it's hard to make an objective measure of a "good team", a few commonalities between teams with highly satisfied members has surfaced. Generally, team members who are highly satisfied with their teams:
 * Communicate open and honestly about their feelings and concerns  
@@ -41,6 +50,8 @@ While it's hard to make an objective measure of a "good team", a few commonaliti
 * Are genuinely concerned about the quality of their work and putting out the best product
 * Aren't afraid to express opinions of dissent
 * Trust in their teammates to also put forward their best efforts  
+
+It is imperative that **the goal of any team should be the growth and experience of its members above all else**. Winning is nice, but remember that only 1 in 100 projects will win, while the others will come second, not finish by the deadline, or be abandoned by a team with split directions. What is more realistically achievable is to strive that each member leaves the event with a positive experience they can draw from in their future endeavors, and to do so starts with setting clear and flexible expectations for team members before the event begins.
 
 # Stage 2: Solution Brainstorming
 The stage at which a theme or problem has been announced and the opening bell has rung. The objective of this stage is to come up with as many ideas as possible while **strictly refraining from evaluating any one of them**. The point here is to cast as wide a net as possible for the largest number of ideas, such that the best ones float to the top.
