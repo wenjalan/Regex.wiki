@@ -44,6 +44,7 @@ Once members have been selected, establish standards of communication and set ou
 
 ## Team Chemistry
 While it's hard to make an objective measure of a "good team", a few commonalities between teams with highly satisfied members has surfaced. Generally, team members who are highly satisfied with their teams:
+
 * Communicate open and honestly about their feelings and concerns  
 * Are able to both provide and receive criticism effectively  
 * Experience a feeling of growth or accomplishment throughout the event  
@@ -58,10 +59,32 @@ The stage at which a theme or problem has been announced and the opening bell ha
 
 ## Ideation
 A Google Doc or similar should be created, such that all members have access to view and edit. Each member should try to come up with as many ideas for projects as possible, while recording them in the document. Ideas should be listed concisely, but specifically. There is to be absolutely zero evaluation or criticism of ideas at this stage. Some tips for generating ideas are as follows:
+
 1. Identify a problem first, then a solution to that problem
 2. Find inspiration from previous projects, event winning submissions, or news stories
 3. Mixing two ideas together
 4. Identify a disadvantaged group, and a solution to an issue they face
+
+Essentially, a team should try and cast as wide a net as possible for possible ideas of projects. Beware of becoming too attached to any one idea. Think of it like panning for gold: it's better to search through a hundred pans for a good nugget than to try to sell a polished turd. Once everyone has exhausted themselves of ideas, take a short break before starting the next stage to give everyone some time to mull things over.  
+
+## Evaluation
+Once the ideation stage is completed, and a short break is taken for dust and feelings to settle, it's time to begin deciding on a project. This stage has the potential to make or break teams, so carry on with due diligence.
+1. Have each member come up with a short list (no more than about 4) of ideas that they see the greatest potential in. Do this separately, such that influence between members is minimal.
+2. Create a table of all those ideas, and begin discussing (as a team) the strengths and weaknesses of each idea.
+
+The goal is to be as objective as possible. Allow unpopular ideas to be argued for, and argue against popular ones. Be very cautious of unanimous opinions, as they are the most dangerous and misleading. As a start to the discussion, here's a list of example parameters to consider:
+
+* Is the idea doable in the amount of time we have?
+* Do we have the necessary knowledge and experience to build the idea? If not, can we learn fast enough?
+* Does the idea suit the themes or values of the event and its judges?
+* What makes the idea original?
+* Does the idea address a current, presentable issue?
+* Who is the idea for? Who's the audience?
+* Can we present this idea for judging effectively?
+* What are some potential unforeseen challenges in undertaking this project?
+* If this idea ends up failing, can we walk away having learned something?
+
+Try to not let your feelings get in the way of evaluations, and be conscious of others' as you work your way from idea to idea. Each member should feel comfortable contributing their thoughts to the conversation at any point, no matter their experience. If you discover potential issues with an idea you originally thought was bulletproof, or find out that an idea you considered worthless actually has some merit, you're on the right track.
 
 # Stage 3: Project Drafting
 The stage at which a solution has been chosen by the team and the details can begin to solidify. The objective of this stage is to get everyone on the same page about what the project should look like, what it doesn't look like, and what is achievable by the end of the event.
