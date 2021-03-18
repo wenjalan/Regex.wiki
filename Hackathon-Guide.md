@@ -87,10 +87,36 @@ The goal is to be as objective as possible. Allow unpopular ideas to be argued f
 Try to not let your feelings get in the way of evaluations, and be conscious of others' as you work your way from idea to idea. Each member should feel comfortable contributing their thoughts to the conversation at any point, no matter their experience. If you discover potential issues with an idea you originally thought was bulletproof, or find out that an idea you considered worthless actually has some merit, you're on the right track.
 
 # Stage 3: Project Drafting
-The stage at which a solution has been chosen by the team and the details can begin to solidify. The objective of this stage is to get everyone on the same page about what the project should look like, what it doesn't look like, and what is achievable by the end of the event.
+The stage at which a solution has been chosen by the team and the details can begin to solidify. The objective of this stage is to get everyone on the same page about what the project should look like, what it doesn't look like, and what is achievable by the end of the event. Start by getting a broad idea of the prototype you aim to deliver:
+
+* What are some alternative ways of solving the same problem?
+* Are there similar projects that have been made? What are their strengths and weaknesses?
+* How would a prototype of the idea differ from a production of the idea?
+
+Next, start defining the details. A list of key features, or similar method, can be used to decide on a Minimum Viable Product (MVP) to deliver. This can be done with the following process:
+
+1. Set up a table with three columns: In-Scope, Future-Scope, and Out-of-Scope
+2. Come up with a feature for the prototype
+3. Categorize the feature into one of the categories
+4. Repeat until ideas are exhausted
+
+Try to keep the In-Scope category down to **the absolutely non-negotiable features needed to provide a proof-of-concept**. Features that aid or add functionality should go into Future-Scope, where if extra time is found, those features can be worked on. Out-of-Scope is for features that deliberately won't be worked on as part of design considerations.  
+
+Novice teams will be overconfident at this stage, and put far too many items into the In-Scope category to finish within the time limit. Remember that to implement a feature, one must learn, write, test, and integrate it, at the bare minimum. Account for extra time needed to debug and fix broken code. Recall that roughly half of all teams never end up submitting a project because they bit off more than they can chew.
 
 # Stage 4: Specifications Writeup
-The stage at which design documents are written, including UI diagrams, program flowcharts, database entity diagrams, class hierarchies, etc. It is also strongly recommended that a **project timeline** be established at this stage.
+The stage at which design documents are written, including UI diagrams, program flowcharts, database entity diagrams, class hierarchies, etc. It is also strongly recommended that a **project timeline** be established at this stage.  
+
+* Have each role define their respective elements. For UI/UX Designers, start with some rough sketches of UI wireframes. For Database Engineers, begin defining some database entities.
+* Each role should work together to define common protocols and standardizations for data transmittal. In English, that means the Back-end, Middle-end, and Front-end teams should agree on what data each needs, in what format, and how to get it to one another.
+
+In creating a project timeline, you are defining a linear order of tasks for each member on the team, and the tasks that need to be completed before another one begins. In the past a simple table has been used, but more sophisticated means are welcome.
+
+* Aim to have all members working on something at all times
+* Take estimates for each task's completion, then add in time for debugging
+* Schedule 1-2 group meetups to readdress where everyone is in their schedules, and whether adjustments need to be made  
+
+The quality of your estimates will largely depend on the experience of your members. Try to keep the items specific, and relevant to the completion of other tasks. Aim to create a detailed, but flexible, schedule that can clearly illustrates what needs to get done before something else can get started.
 
 # Stage 5: Implementation
 The stage at which the implementation of the project occurs, and the stage that usually takes the majority of the time. It is here where the real "programming" beings.
