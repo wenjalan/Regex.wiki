@@ -14,6 +14,7 @@ The Hackathon Guide is currently presented as six chapters:
 4. [Specifications Writeup](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-4-specifications-writeup)
 5. [Implementation](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-5-implementation)
 6. [Presentation](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-6-presentation)
+7. [Conclusion](https://github.com/wenjalan/Regex/wiki/Hackathon-Guide#stage-7-conclusion)
 
 
 # Stage 1: Team Formation
@@ -119,7 +120,29 @@ In creating a project timeline, you are defining a linear order of tasks for eac
 The quality of your estimates will largely depend on the experience of your members. Try to keep the items specific, and relevant to the completion of other tasks. Aim to create a detailed, but flexible, schedule that can clearly illustrates what needs to get done before something else can get started.
 
 # Stage 5: Implementation
-The stage at which the implementation of the project occurs, and the stage that usually takes the majority of the time. It is here where the real "programming" beings.
+The stage at which the implementation of the project occurs, and the stage that usually takes the majority of the time. It is here where the real "programming" begins. There's not much planning to be done here, as people will mostly be working on their individual deliverables, and coming together to do testing at various points. Inevitably, there will be snags in production, changes in specs, and many minutes spent testing and debugging. Anticipate these things, and prepare ample time to deal with them. It should also be noted that during this period, other event-related sideshows such as panels may come up from time to time, and usually guidance and mentors are available to you. Use these resources, the earlier you solve a problem with the help of an advisor, the more time you'll have to test and deliver your final project.
 
 # Stage 6: Presentation
-The stage at which submission materials are created, for the purposes of judging. This stage usually occurs during the late parts of the Implementation stage, and runs up until the deadline of the event.
+The stage at which submission materials are created, for the purposes of judging. This stage usually occurs during the late parts of the Implementation stage, and runs up until the deadline of the event. Submissions for events can vary, and some common elements for submissions are as follows:
+* Short slideshow  
+* DevPost post  
+* GitHub repo link  
+* Video presentation
+* Live demonstration  
+
+Near the final hour of the event, one member should be dedicated to preparing the submission materials. This oftentimes includes a short description of the project, how it was made, and responses to the judging criteria. Whoever handles this responsibility should have a good idea of how all parts of the project work, and have a good idea of what the judges are looking for. Some tips for this section:
+* Write a one sentence short pitch
+* Write a one paragraph elevator pitch 
+* For presentations, use the judging criteria as an outline
+* If you have one, include a live tech demonstration  
+
+The quality of your team's presentation will come down to your ability to communicate and appeal to the themes and values of the judges. Appoint someone who can perform that.
+
+# Stage 7: Conclusion
+If at this point your team is still conscious, congratulations! You probably didn't win, but that's fine. Now's the time to reflect on your experiences, and to really digest what you all just spent a good numbers of hours doing. Some guidelines for the post-mortem section include:
+
+* Have each member voice their impression of the event
+* Share what everyone learned, what caused trouble, and what they'll do different next time
+* Come up with a list of improvements to take to the next event
+
+These post-mortem sections ensure that every event Regex goes to builds upon the last one. The strength in our strategies lies not in winning everything we go to, but learning from everything we go to. Winning is nice, though.
