@@ -1,4 +1,4 @@
-_This page will be updated periodically. Changes may be made as new ideas and experience come to light._
+_This page will be updated periodically._
 
 # Purpose
 The Hackathon Guide was made to serve the following use cases:  
